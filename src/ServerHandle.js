@@ -98,7 +98,7 @@ class ServerHandle
 
         this.logger.inform( "ticker begin" );
         this.logger.inform( `Gloobix ${ this.version }` );
-        this.logger.inform( `gamemode: ${ this.gamemode.name }` );
+        this.logger.inform( `gamemode: ${ this.settings.serverName }` );
         return true;
     }
 

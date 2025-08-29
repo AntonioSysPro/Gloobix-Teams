@@ -7,8 +7,8 @@
     "listenerMaxConnectionsPerIP": 10,
     "listeningPort": 443,
     "serverFrequency": 15,
-    "serverName": "FFA-GLOOBIX",
-    "serverGamemode": "FFA",
+    "serverName": "TEAMS",
+    "serverGamemode": "Teams",
     "chatEnabled": true,
     "chatFilteredPhrases": [
         "4r5e",
@@ -6030,7 +6030,7 @@
     "worldPlayerDisposeDelay": 1500,
     "worldEatMult": 1.140175425099138,
     "worldEatOverlapDiv": 3,
-    "worldPlayerBotsPerWorld": 10,
+    "worldPlayerBotsPerWorld": 40,
     "worldPlayerBotNames": [
         "Zarnix",
         " Lufario",
@@ -8120,7 +8120,7 @@
     "mothercellMaxSize": 65535,
     "playerRoamSpeed": 22,
     "playerRoamViewScale": 0.4,
-    "playerViewScaleMult": 1,
+    "playerViewScaleMult": 1.3,
     "playerMinViewScale": 0,
     "playerMaxNameLength": 24,
     "playerAllowSkinInName": true,

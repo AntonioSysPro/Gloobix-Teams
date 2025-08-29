@@ -150,8 +150,8 @@ class LegacyProtocol extends Protocol
         const legacy = {
             mode: stats.gamemode,
             update: stats.loadTime,
-            playersTotal: stats.external,
-            playersAlive: stats.playing,
+            playersTotal: stats.external + this.settings.worldPlayerBotsPerWorld,
+            playersAlive: stats.playing + this.settings.worldPlayerBotsPerWorld,
             playersSpect: stats.spectating,
             playersLimit: stats.limit
         };

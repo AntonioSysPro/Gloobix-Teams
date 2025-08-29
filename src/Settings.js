@@ -11,7 +11,7 @@ const value = Object.seal( {
 
     //server
     serverFrequency: 15,
-    serverName: "TEAMS-GLOOBIX",
+    serverName: "TEAMS",
     serverGamemode: "Teams",
 
     //chat
@@ -32,7 +32,7 @@ const value = Object.seal( {
     worldPlayerDisposeDelay: 25 * 60,
     worldEatMult: 1.140175425099138,
     worldEatOverlapDiv: 3,
-    worldPlayerBotsPerWorld: 10,
+    worldPlayerBotsPerWorld: 40,
     worldPlayerBotNames: fs.readFileSync( __dirname + "/txt/botnames.txt", "utf-8" ).split( "," ),
     worldPlayerBotSkins: fs.readFileSync( __dirname + "/txt/skinList.txt", "utf-8" ).split( "," ),
     worldMinionsPerPlayer: 0,
@@ -92,7 +92,7 @@ const value = Object.seal( {
     //player
     playerRoamSpeed: 22,
     playerRoamViewScale: 0.4,
-    playerViewScaleMult: 1,
+    playerViewScaleMult: 1.3,
     playerMinViewScale: 0,
     playerMaxNameLength: 24,
     playerAllowSkinInName: true,
